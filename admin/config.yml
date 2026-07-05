@@ -1,0 +1,22 @@
+backend:
+  name: git-gateway
+  branch: main
+
+local_backend: true
+
+media_folder: "images"
+public_folder: "images"
+
+collections:
+  - name: "settings"
+    label: "Date Contact Site"
+    delete: false
+    editor:
+      preview: false
+    files:
+      - name: "general"
+        label: "Telefon și Email"
+        file: "index.html"
+        fields:
+          - {label: "Număr Telefon", name: "phone", widget: "string", default: "+1 (800) 123-4567"}
+          - {label: "Email Contact", name: "email", widget: "string", default: "info@goshipauto.com"}
